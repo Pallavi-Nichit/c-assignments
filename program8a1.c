@@ -14,3 +14,7 @@
     printf("Sum of the array elements = %d\n", sum);
     return 0;
 }
+// output
+Enter the number of elements: 5
+Enter 5 elements: 10 20 30 40 50
+ Sum of the array elements = 150
