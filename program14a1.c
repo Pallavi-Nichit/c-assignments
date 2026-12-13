@@ -22,3 +22,15 @@ int main() {
     printf("Value stored in pptr itself = %p\n", (void*)pptr);
     return 0;
 }
+// output
+Enter an integer value: 25
+
+Value of num (direct)        = 25
+Value of num via ptr (*ptr)  = 25
+Value of num via pptr (**pptr) = 25
+
+Address of num          = 0x7ffe1234
+Value stored in ptr     = 0x7ffe1234
+Value stored in pptr (*pptr) = 0x7ffe1234
+Address of ptr (&ptr)   = 0x7ffe1230
+Value stored in pptr itself = 0x7ffe1230
