@@ -18,3 +18,8 @@ int main() {
     printf("After swapping: x = %d, y = %d\n", x, y);
     return 0;
 } 
+// output
+Enter two numbers: 10 20
+
+Before swapping: x = 10, y = 20
+After swapping: x = 20, y = 10
