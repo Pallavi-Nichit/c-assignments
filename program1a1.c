@@ -11,3 +11,6 @@ printf("The area of the circle is %f", area);
 return 0;
 
 }
+// output
+Enter the radius of the circle: 5
+The area of the circle is 78.539749
