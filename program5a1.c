@@ -5,13 +5,20 @@ int number;
 printf("Enter a number  ");
 scanf("%d", & number);
 if (number>0)
-printf("The number is positive\n");
+  printf("The number is positive\n");
 else if (number<0)
-printf("The number is negative\n");
+  printf("The number is negative\n");
 else
-printf("The number is zero\n");
-
-
+  printf("The number is zero\n");
 return 0;
 
 }
+// output
+Enter a number: 15
+The number is positive
+
+Enter a number: -8
+The number is negative
+
+Enter a number: 0
+The number is zero
