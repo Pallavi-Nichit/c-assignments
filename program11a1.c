@@ -30,4 +30,38 @@ int main() {
     }
     return 0;
 } 
+//output
+Enter number of employees: 3
+
+Enter details of employee 1:
+Employee ID: 101
+Name: Rahul
+Salary: 25000
+
+Enter details of employee 2:
+Employee ID: 102
+Name: Priya
+Salary: 30000
+
+Enter details of employee 3:
+Employee ID: 103
+Name: Amit
+Salary: 28000
+
+    --- Employee Details ---
+
+Employee 1:
+ID     : 101
+Name   : Rahul
+Salary : 25000.00
+
+Employee 2:
+ID     : 102
+Name   : Priya
+Salary : 30000.00
+
+Employee 3:
+ID     : 103
+Name   : Amit
+Salary : 28000.00
 
